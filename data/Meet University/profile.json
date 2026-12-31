@@ -1,0 +1,102 @@
+{
+  "company": "Meet University",
+  "facts": [
+    {
+      "claim": "Meet University was founded in 2013 by an Ivy League alumnus and two seasoned edupreneurs",
+      "source_url": "https://www.meetuniversity.com/about",
+      "quote": "Founded in 2013 by an Ivy League alumnus and two seasoned edupreneurs, Meet University was born out of a vision to make studying abroad accessible, personalized, and hassle‑free for students in India.",
+      "quote_found": false
+    },
+    {
+      "claim": "The mission is to empower students to achieve their dreams of studying abroad by offering comprehensive, technology‑driven educational guidance",
+      "source_url": "https://www.meetuniversity.com/about",
+      "quote": "At Meet University, our mission is simple: Empower students to achieve their dreams of studying abroad by offering comprehensive, technology‑driven educational guidance.",
+      "quote_found": false
+    },
+    {
+      "claim": "Provides personalized one‑on‑one counseling for university and course selection",
+      "source_url": "https://www.meetuniversity.com/about",
+      "quote": "Personalized Counseling – Receive one‑on‑one guidance tailored to your academic interests and personal goals.",
+      "quote_found": false
+    },
+    {
+      "claim": "Offers immigration guidance services including visa category selection and interview coaching",
+      "source_url": "https://www.meetuniversity.com/immigration",
+      "quote": "Our comprehensive immigration guidance services are designed to simplify the complex process of obtaining the necessary visas and permits to study and live abroad.",
+      "quote_found": true
+    },
+    {
+      "claim": "Helps students build Ivy League‑level profiles from Grade 8 onward",
+      "source_url": "https://www.meetuniversity.com/ivy",
+      "quote": "At Meet University, we help students craft extraordinary profiles that stand out to Ivy League and other top global universities.",
+      "quote_found": true
+    },
+    {
+      "claim": "Provides information on studying in Australia, highlighting world‑class universities and post‑study work visa options",
+      "source_url": "https://www.meetuniversity.com/study_in_australia",
+      "quote": "Australia is a top destination for international students, offering world‑class education... International students in Australia can apply for a Temporary Graduate visa (subclass 485) after completing their studies.",
+      "quote_found": false
+    },
+    {
+      "claim": "Promotes Canada as a destination with post‑graduation work permits and pathways to permanent residency",
+      "source_url": "https://www.meetuniversity.com/study_in_canada",
+      "quote": "International students benefit from diverse programs, post‑graduation work permits, and pathways to permanent residency.",
+      "quote_found": false
+    },
+    {
+      "claim": "Highlights Germany’s affordable tuition, research focus, and 18‑month post‑study work visa",
+      "source_url": "https://www.meetuniversity.com/study_in_germany",
+      "quote": "Germany is a top destination for international students, offering high‑quality education, affordable tuition fees... International students can apply for an 18‑month post‑study work visa after completing their degree.",
+      "quote_found": false
+    },
+    {
+      "claim": "Positions Ireland as a two‑year post‑study work visa destination with strong industry connections",
+      "source_url": "https://www.meetuniversity.com/study_in_ireland",
+      "quote": "Ireland is a top destination for international students, offering a two‑year post‑study work visa, access to global companies like Google and Microsoft...",
+      "quote_found": false
+    },
+    {
+      "claim": "Offers scholarships for New Zealand study, including government‑funded fully‑covered awards",
+      "source_url": "https://www.meetuniversity.com/study_in_new_zealand",
+      "quote": "New Zealand offers a variety of scholarships for international students, including New Zealand Government Scholarships: Fully funded scholarships covering tuition, living expenses, and travel costs.",
+      "quote_found": false
+    }
+  ],
+  "assumptions": [
+    {
+      "claim": "Meet University’s primary customer segment is Indian students seeking to study abroad",
+      "reason": "The ‘about’ page explicitly mentions making studying abroad accessible for students in India."
+    },
+    {
+      "claim": "The company generates revenue through counseling fees, immigration service fees, and possibly commissions from partner universities",
+      "reason": "Typical business models for education consultants offering personalized counseling and visa services."
+    },
+    {
+      "claim": "Meet University maintains a digital platform to host its extensive university database",
+      "reason": "The description of a “technology‑driven” approach and “extensive database of undergraduate and postgraduate programs” implies an online platform."
+    },
+    {
+      "claim": "Its positioning targets high‑achieving students aiming for elite (Ivy League or top global) institutions",
+      "reason": "The dedicated “Ivy Profile Building” service indicates a focus on elite university aspirations."
+    },
+    {
+      "claim": "The brand emphasizes a holistic journey from pre‑university preparation through post‑study work and settlement",
+      "reason": "Services span from early profile building to immigration and post‑study visa guidance."
+    }
+  ],
+  "products_services": [
+    "Personalized university and course counseling",
+    "University & course search database",
+    "Standardized test preparation (SAT, ACT, AP)",
+    "Immigration and visa assistance",
+    "Ivy League profile building program",
+    "Scholarship and financial aid advisory"
+  ],
+  "customer_segments": [
+    "Indian high school and undergraduate students",
+    "Parents of prospective study‑abroad candidates",
+    "International students seeking post‑study work opportunities",
+    "Students targeting elite (Ivy League/top global) universities"
+  ],
+  "positioning": "Meet University positions itself as a technology‑driven, end‑to‑end education partner that empowers Indian students to secure admission, visas, and career pathways at top global universities—from early profile building for elite institutions to post‑study work and settlement."
+}
