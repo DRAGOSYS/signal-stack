@@ -48,14 +48,14 @@ lines = [f"# Monday Brief: {company}", f"Generated {datetime.now():%d %b %Y %H:%
 lines.append("Note: internal data in this demo is simulated.")
 for key, heading in SECTIONS:
     lines.append(f"\n## {heading}")
-    items = [i for i in brief.get(key, []) if set(i["ids"]) & valid]
+    items = [i for i in brief.get(key, [])  if isinstance(i, dict) and set(i.get("ids", [])) & valid]
     if not items:
         lines.append("No meaningful development found.")
     for i in items:
-        refs = " ".join(f"[S{n}]" for n in i["ids"] if n in valid)
+        refs = " ".join(f"[S{n}]" for n in i.get("ids", []) if n in valid)
         extra = "; ".join(f"{k.replace('_', ' ')}: {v}" for k, v in i.items()
                           if k not in ("text", "ids"))
-        lines.append(f"- {i['text']} {refs}" + (f" ({extra})" if extra else ""))
+        lines.append(f"- {i.get('text', '')} {refs}" + (f" ({extra})" if extra else ""))
 
 lines.append("\n## Source Appendix")
 for s in signals:
