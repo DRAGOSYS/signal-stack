@@ -16,7 +16,8 @@ st.set_page_config(page_title="Signal Stack", layout="wide")
 companies = sorted(p.name for p in Path("data").iterdir() if p.is_dir())
 company = st.sidebar.selectbox("Company", companies, index=companies.index(COMPANY))
 page = st.sidebar.radio("Page", ["Monday Brief", "Intelligence Feed",
-                                 "Sources", "Run Logs","Company","Interview","Settings"])
+                                 "Sources", "Run Logs", "Company", "Interview",
+                                 "Settings", "Internal Upload"])
 st.title(f"{page}: {company}")
 
 with Session(engine) as session:
