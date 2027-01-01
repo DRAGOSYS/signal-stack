@@ -1,0 +1,13 @@
+streamlit
+trafilatura
+courlan
+sqlmodel
+groq
+python-dotenv
+ddgs
+apscheduler<4
+tzdata
+pandas
+openpyxl
+pypdf
+pysocks
