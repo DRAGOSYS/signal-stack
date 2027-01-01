@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Can you share your current annual revenue, its primary sources (e.g., trading fees, mutual fund commissions, Rainmatter investments), and the growth rate you\u2019ve seen over the past three years?",
+    "answer": "1000000 and growth rate of 5.5percent"
+  },
+  {
+    "question": "What are the primary internal data sources (e.g., trading platform logs, transaction records, customer support tickets, marketing/education usage metrics) that you currently capture, and how are they stored and accessed today?",
+    "answer": "property,real estate and government backing"
+  },
+  {
+    "question": "Could you clarify the specific internal data systems you use\u2014for example, the databases or data warehouses that store trading logs, transaction records, support tickets, and education platform metrics\u2014and how your teams currently access and query this data?",
+    "answer": "SKIPPED"
+  },
+  {
+    "question": "What are the key pain points and unmet needs that your retail investors and traders experience when using traditional brokerage services, and how does Zerodha\u2019s platform specifically address each of those issues?",
+    "answer": "money management ,financial schemes"
+  },
+  {
+    "question": "What are your current customer acquisition cost (CAC) and churn rate, and how do these metrics compare to industry benchmarks?",
+    "answer": "none"
+  },
+  {
+    "question": "Could you share how you track and measure the impact of your educational initiatives (e.g., Varsity) on user engagement, trading activity, and retention? What key metrics do you monitor and how do you attribute changes in customer behavior to these programs?",
+    "answer": "stock trading firm"
+  },
+  {
+    "question": "Who do you consider your main competitors in the Indian brokerage and fintech space, and what specific competitive advantages or unique value propositions keep customers choosing Zerodha over them?",
+    "answer": "SKIPPED"
+  },
+  {
+    "question": "What are your top three strategic growth goals for the next 3\u20115 years, and which new product or market segments are you prioritizing to achieve them?",
+    "answer": "increase in revenue ,growth rate"
+  },
+  {
+    "question": "What regulatory or compliance risks do you foresee impacting your operations in the next 12\u201324 months, and how is the team preparing to mitigate them?",
+    "answer": "none"
+  },
+  {
+    "question": "Can you describe the current architecture of your data infrastructure\u2014specifically, which databases or data warehouses store your trading logs, transaction records, support tickets, and education platform metrics, and how do your analytics and product teams access and query this data today?",
+    "answer": "SKIPPED"
+  }
+]

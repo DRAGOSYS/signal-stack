@@ -1,0 +1,113 @@
+{
+  "company": "Zerodha",
+  "facts": [
+    {
+      "claim": "Zerodha has 1.8+ crore customers trusting it with ~₹9 lakh crores of equity investments and contributes 15% of daily retail exchange volumes in India",
+      "source_url": "https://zerodha.com",
+      "quote": "That's why 1.8+ crore customers trust Zerodha with ~ ₹9 lakh crores of equity investments, making us India’s largest broker; contributing to 15% of daily retail exchange volumes in India.",
+      "source_type": "self-reported",
+      "quote_found": true
+    },
+    {
+      "claim": "Zerodha offers free equity delivery, direct mutual funds, intraday and F&O trading, and free market education",
+      "source_url": "https://zerodha.com",
+      "quote": "Free account opening Free equity delivery and direct mutual funds Intraday and F&O Free and open market education",
+      "source_type": "self-reported",
+      "quote_found": false
+    },
+    {
+      "claim": "Zerodha pioneered discount broking and price transparency in India with flat fees and no hidden charges",
+      "source_url": "https://zerodha.com",
+      "quote": "We pioneered the concept of discount broking and price transparency in India. Flat fees and no hidden charges.",
+      "source_type": "self-reported",
+      "quote_found": true
+    },
+    {
+      "claim": "Zerodha started operations on 15 August 2010",
+      "source_url": "https://zerodha.com/about/",
+      "quote": "We kick-started operations on the 15th of August, 2010 with the goal of breaking all barriers that traders and investors face in India",
+      "source_type": "self-reported",
+      "quote_found": true
+    },
+    {
+      "claim": "Zerodha runs open online educational initiatives such as Varsity, the largest online stock market education book in the world",
+      "source_url": "https://zerodha.com",
+      "quote": "Free and open market education Varsity, the largest online stock market education book in the world covering everything from the basics to advanced t",
+      "source_type": "self-reported",
+      "quote_found": false
+    },
+    {
+      "claim": "Zerodha’s fintech fund and incubator Rainmatter has invested in several fintech startups",
+      "source_url": "https://zerodha.com/about/",
+      "quote": "Rainmatter, our fintech fund and incubator, has invested in several fintech startups with the goal of growing the Indian capital markets.",
+      "source_type": "self-reported",
+      "quote_found": true
+    },
+    {
+      "claim": "Zerodha is bootstrapped, profitable from early days, and has no external investor pressure",
+      "source_url": "https://zerodha.com/about/philosophy",
+      "quote": "As a for-profit company, we have no external investor pressure, thanks to us being bootstrapped and profitable from our early days.",
+      "source_type": "self-reported",
+      "quote_found": true
+    },
+    {
+      "claim": "Zerodha’s philosophy excludes advertising, spamming, push notifications, and inducements that are not in customers’ interest",
+      "source_url": "https://zerodha.com/about/philosophy",
+      "quote": "Central to our philosophies are: not advertising, spamming, pushing, or inducing customers to take actions that are not in their interest.",
+      "source_type": "self-reported",
+      "quote_found": true
+    },
+    {
+      "claim": "Zerodha’s mobile apps request only necessary permissions and do not track or profile customers",
+      "source_url": "https://zerodha.com/about/philosophy",
+      "quote": "Our mobile apps only seek permissions that are necessary for their functioning. There is no direct or indirect tracking or profiling of customer behaviour in any f",
+      "source_type": "self-reported",
+      "quote_found": true
+    },
+    {
+      "claim": "Zerodha claims to have a “customer‑first always” approach and high trust among users",
+      "source_url": "https://zerodha.com",
+      "quote": "Customer-first always That's why 1.8+ crore customers trust Zerodha...",
+      "source_type": "self-reported",
+      "quote_found": false
+    }
+  ],
+  "assumptions": [
+    {
+      "claim": "Zerodha’s primary customer segment is retail individual investors and traders in India",
+      "reason": "The website repeatedly references retail trading volumes, individual customers, and education for retail traders."
+    },
+    {
+      "claim": "Zerodha’s product ecosystem includes multiple platforms (Kite, Coin, Varsity, etc.)",
+      "reason": "Mention of “Zerodha universe” and “powerful ecosystem of investment platforms” implies multiple distinct products."
+    },
+    {
+      "claim": "Zerodha’s pricing model is a flat fee per trade rather than a percentage commission",
+      "reason": "Statement about “flat fees and no hidden charges” and pioneering discount broking suggests a per‑trade flat fee."
+    },
+    {
+      "claim": "Rainmatter’s investments are aimed at enhancing Zerodha’s service offerings",
+      "reason": "Rainmatter is described as a fintech fund and incubator with the goal of growing Indian capital markets, implying strategic synergy."
+    },
+    {
+      "claim": "Zerodha’s growth is largely word‑of‑mouth driven rather than through paid advertising",
+      "reason": "Philosophy explicitly rejects advertising and highlights referrals as growth driver."
+    }
+  ],
+  "products_services": [
+    "Equity delivery trading",
+    "Direct mutual fund investing",
+    "Intraday and futures & options (F&O) trading",
+    "Variety of fintech startup services via Rainmatter",
+    "Online market education (Varsity)",
+    "Discount brokerage platform (Kite)",
+    "Investment platform for mutual funds (Coin)"
+  ],
+  "customer_segments": [
+    "Retail individual investors",
+    "Retail traders",
+    "First‑time investors",
+    "Self‑directed investors seeking low‑cost brokerage"
+  ],
+  "positioning": "Zerodha positions itself as India’s largest discount broker with a customer‑first, transparent, and technology‑driven ecosystem, offering free or low‑cost trading and education while avoiding advertising and invasive practices."
+}

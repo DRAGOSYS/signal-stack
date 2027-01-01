@@ -22,7 +22,7 @@ class Source(SQLModel, table=True):
 
 def ask(prompt, data, tokens):
     reply = Groq().chat.completions.create(
-        model="openai/gpt-oss-120b",
+        model="openai/gpt-oss-20b",
         messages=[{"role": "system", "content": prompt},
                   {"role": "user", "content": json.dumps(data)}],
         response_format={"type": "json_object"},

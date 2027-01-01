@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What are the most critical data points you currently collect from each of your customer segments (e.g., SC/ST student complaints, startup incubation metrics, instrumentation usage, partnership engagement) and how are they stored/structured at present?",
+    "answer": "all"
+  },
+  {
+    "question": "How does BIT\u202fMesra currently generate revenue from its key services (e.g., the Central Instrumentation Facility, entrepreneurship incubation programs, and industry partnerships) and what are the main cost drivers for each of these streams?",
+    "answer": "all"
+  },
+  {
+    "question": "What are BIT\u202fMesra\u2019s strategic growth goals for the next 3\u20135 years across its key revenue streams (e.g., instrumentation services, incubation programs, industry partnerships), and what KPIs will you track to measure progress toward these targets?",
+    "answer": "expansion through revenue"
+  },
+  {
+    "question": "Which organizations or programs does BIT Mesra consider its main competitors for each of its key service lines (e.g., instrumentation services, entrepreneurship incubation, industry partnership outreach), and what specific strengths or gaps differentiate BIT Mesra\u2019s offerings from these competitors?",
+    "answer": "brand value"
+  },
+  {
+    "question": "What are the top three risks\u2014operational, financial, or strategic\u2014that could threaten BIT\u202fMesra\u2019s ability to deliver on its growth goals for instrumentation services, incubation programmes, and industry partnerships, and how do you currently monitor or mitigate each risk?",
+    "answer": "SKIPPED"
+  },
+  {
+    "question": "What are the top three risks\u2014operational, financial, or strategic\u2014that could threaten BIT\u202fMesra\u2019s ability to deliver on its growth goals for instrumentation services, incubation programmes, and industry partnerships, and how do you currently monitor or mitigate each risk?",
+    "answer": "none"
+  },
+  {
+    "question": "Could you identify the top three operational, financial, or strategic risks that could jeopardize BIT\u202fMesra\u2019s ability to achieve its growth targets across the Central Instrumentation Facility, incubation programs, and industry partnership initiatives, and explain how you currently monitor or mitigate each of these risks?",
+    "answer": "no monitoring"
+  },
+  {
+    "question": "What specific tools, processes, or teams do you plan to put in place to actively monitor and mitigate the key operational, financial, and strategic risks you identified for the Central Instrumentation Facility, incubation programs, and industry partnership initiatives?",
+    "answer": "several seminars and programs"
+  },
+  {
+    "question": "Could you detail the specific processes, tools, and responsible teams you plan to establish for actively monitoring and mitigating the operational, financial, and strategic risks you identified for the Central Instrumentation Facility, incubation programs, and industry partnership initiatives?",
+    "answer": "open sourced"
+  },
+  {
+    "question": "What specific data sources and metrics do you currently collect that could support real\u2011time monitoring of the operational, financial, and strategic risks for each of your key service lines (Instrumentation Facility, Incubation Programs, Industry Partnerships), and how are these data currently integrated (if at all) into a unified reporting or alerting system?",
+    "answer": "open source"
+  }
+]

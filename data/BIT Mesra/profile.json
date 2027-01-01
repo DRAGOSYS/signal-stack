@@ -1,103 +1,105 @@
 {
-  "company": "BIT Mesra",
+  "company": "BIT MESRA",
   "facts": [
     {
-      "claim": "A committee has been constituted to resolve discriminating complaints received from SC/ST students, faculty and staff members of the Institute.",
+      "claim": "A committee has been constituted to resolve discriminating complaints received from SC/ST students, faculty and staff members of the Institute in accordance with UGC’s regulation.",
       "source_url": "https://bitmesra.ac.in/Content/1/392",
       "quote": "In pursuant to UGC’s regulation, a committee has been constituted to resolve the discriminating complaints received from SC/ST students, faculty and staff members of the Institute.",
       "quote_found": true
     },
     {
-      "claim": "The institute coordinates with university authorities to implement UGC and State Government policies for the benefit of SC/ST students and employees.",
+      "claim": "The committee aims to coordinate with university authorities to implement policies and programmes launched by the State Government and the UGC for SC/ST students and employees.",
       "source_url": "https://bitmesra.ac.in/Content/1/392",
       "quote": "To co-ordinate with the university authorities in the implementation of the various policies and programmes launched by the State Government and the UGC for the benefit of the SC/ST students and employees.",
       "quote_found": true
     },
     {
-      "claim": "BIT Mesra provides a Central Instrumentation Facility with advanced analytical equipment for internal and external users.",
-      "source_url": "https://bitmesra.ac.in/Visit-Other-Department/1/190",
-      "quote": "The Central Instrumentation Facility, at BIT Mesra, has been created with an objective of providing a central facility of latest and advanced analytical techniques... The facilities are availed by approximately 1500 internal users and 500 external users annually.",
-      "quote_found": false
-    },
-    {
-      "claim": "BIT Mesra runs an Innovation Incubation and Entrepreneurship (IIE) Policy and a Startup Policy.",
-      "source_url": "https://bitmesra.ac.in/Other-Department-Pages/content/1/202/218",
-      "quote": "1. Innovation Incubation and Entrepreneurship (IIE) Policy : IIE POLICY 2. Startup Policy : STARTUP-POLICY",
-      "quote_found": false
-    },
-    {
-      "claim": "BIT-STEP aims to become a premier national platform for innovation‑driven entrepreneurship, supporting technology‑based startups and inclusive industrial growth.",
-      "source_url": "https://bitmesra.ac.in/Visit-Other-Department/1/564",
-      "quote": "To become a premier national platform for innovation-driven entrepreneurship by nurturing technology-based startups, promoting inclusive industrial growth, and serving as a model for sustainable enterprise development across India.",
+      "claim": "The committee seeks to develop awareness among SC/ST students about government scholarships and fellowships.",
+      "source_url": "https://bitmesra.ac.in/Content/1/392",
+      "quote": "To develop awareness among the SC/ST students about the government scholarships and fellowships",
       "quote_found": true
     },
     {
-      "claim": "The institute has multiple MoUs with industry and academic partners such as IIT Delhi, Central Leather Research Institute and Jharkhand State Pollution Control Board.",
+      "claim": "The committee ensures implementation of reservation rules in student admission and appointments to teaching and non‑teaching positions.",
+      "source_url": "https://bitmesra.ac.in/Content/1/392",
+      "quote": "To ensure the implementation of the rules of reservation in student's admission and appointments in teaching and non-teaching position",
+      "quote_found": true
+    },
+    {
+      "claim": "The committee promotes higher education among SC/ST and weaker communities who are economically and socially deprived.",
+      "source_url": "https://bitmesra.ac.in/Content/1/392",
+      "quote": "To promote higher education among the SC/ST and weaker communities, who are economically and socially deprived, in the higher education institution.",
+      "quote_found": true
+    },
+    {
+      "claim": "BIT Mesra offers an Innovation Incubation and Entrepreneurship (IIE) Policy and a Startup Policy.",
+      "source_url": "https://bitmesra.ac.in/Other-Department-Pages/content/1/202/218",
+      "quote": "Innovation Incubation and Entrepreneurship (IIE) Policy : IIE POLICY",
+      "quote_found": true
+    },
+    {
+      "claim": "BIT Mesra hosts an Entrepreneurship Development Cell (EDC) Portal.",
+      "source_url": "https://bitmesra.ac.in/Other-Department-Pages/content/1/202/218",
+      "quote": "Entrepreneurship Development Cell : EDC Portal",
+      "quote_found": true
+    },
+    {
+      "claim": "BIT Mesra maintains a list of Memoranda of Understanding (MoUs) with academic and industry partners, including Jharkhand State Pollution Control Board, CRPF, Delhi Technological University, IIT Hauz Khas, and Central Leather Research Institute.",
       "source_url": "https://bitmesra.ac.in/Other-Department-Pages/content/1/202/65",
-      "quote": "MoU Documents: 4. Delhi Technological University-Delhi and BIT, Mesra 5. Indian Institute of Technology – Hauz Khas, New Delhi and BIT , Mesra 6. Central Leather Research Institute- Adyar- Chennai and BIT , Mesra",
-      "quote_found": false
+      "quote": "MOU Initiatives : Past & Current MoUs",
+      "quote_found": true
     },
     {
-      "claim": "BIT Mesra offers undergraduate, postgraduate, PhD and online programs across engineering, sciences, management and humanities.",
-      "source_url": "https://bitmesra.ac.in/Other-Department-Pages/content/1/202/729",
-      "quote": "UG Programs, PG Programs, PhD Programs, Online Programs",
-      "quote_found": false
-    },
-    {
-      "claim": "A Value Education Cell has been set up to integrate human values into technical education, following AICTE guidelines.",
-      "source_url": "https://bitmesra.ac.in/Visit-Other-Department/1/422",
-      "quote": "A Value Education Cell has been setup in the Institute under the guidelines of AICTE... The prime objective of the Value Education Cell is to integrate human values in technical education.",
-      "quote_found": false
-    },
-    {
-      "claim": "Quarter housing is provided to BIT Mesra employees on a limited basis.",
-      "source_url": "https://bitmesra.ac.in/Visit-Other-Department/1/557",
-      "quote": "Vacant quarters in the Institute Campus are available for allotment. Employees of the Mesra Campus may apply to the Estate Office for allotment of quarters...",
-      "quote_found": false
-    },
-    {
-      "claim": "All queries regarding analysis, charges and payment must be sent to cif@bitmesra.ac.in; personal emails are not entertained.",
+      "claim": "The Central Instrumentation Facility at BIT Mesra provides advanced analytical techniques for research, serving about 1500 internal and 500 external users annually.",
       "source_url": "https://bitmesra.ac.in/Visit-Other-Department/1/190",
-      "quote": "All queries regarding analysis, charges, payment should be sent only on cif@bitmesra.ac.in. Email sent on personal mails will not be entertained.",
+      "quote": "The Central Instrumentation Facility, at BIT Mesra, has been created with an objective of providing a central facility of latest and advanced analytical techniques for research in various areas of science and technology. It houses several highly sophisticated and modern analytical equipments offering its users, a wide range of analytical methods/techniques for chemical/material analysis/testing/characterization enabling them to keep pace with developments taking place globally, publish their research findings in peer reviewed high impact factor journals and through their concerted efforts contribute to the uplift of the society at large.This facility is extensively used by undergraduate, post graduate, doctoral students and faculty members. The facility is also extended to external organizations mainly academic institutions in the country, on chargeable basis. The facilities are availed by approximately 1500 internal users and 500 external users annually.",
+      "quote_found": true
+    },
+    {
+      "claim": "BIT Mesra has a Value Education Cell established under AICTE guidelines to integrate human values into technical education.",
+      "source_url": "https://bitmesra.ac.in/Visit-Other-Department/1/422",
+      "quote": "A Value Education Cell has been setup in the Institute under the guidelines of AICTE, and with the kind permission of the Vice Chancellor, Prof. Indranil Manna.The prime objective of the Value Education Cell is to integrate human values in technical education.",
+      "quote_found": true
+    },
+    {
+      "claim": "BIT Mesra runs a BIT-STEP programme aimed at becoming a premier national platform for innovation-driven entrepreneurship, offering access to research, infrastructure, mentorship and financial linkages.",
+      "source_url": "https://bitmesra.ac.in/Visit-Other-Department/1/564",
+      "quote": "To become a premier national platform for innovation-driven entrepreneurship by nurturing technology-based startups, promoting inclusive industrial growth, and serving as a model for sustainable enterprise development across India.",
       "quote_found": true
     }
   ],
   "assumptions": [
     {
-      "claim": "The primary customer segment includes prospective and current students seeking higher education.",
-      "reason": "The site lists UG, PG, PhD, and online programs, indicating focus on student enrollment."
+      "claim": "BIT Mesra is a public technical university located in Jharkhand, India.",
+      "reason": "All provided URLs use the domain bitmesra.ac.in, indicating a .ac.in academic institution in India."
     },
     {
-      "claim": "Industry partners are a key customer segment for research collaborations and MoUs.",
-      "reason": "Multiple MoUs with industry entities are highlighted, suggesting service to industry partners."
+      "claim": "BIT Mesra offers undergraduate, postgraduate, PhD and online programmes across various engineering and science disciplines.",
+      "reason": "The navigation menu lists UG, PG, PhD, and Online Programs under Academic Program."
     },
     {
-      "claim": "External researchers and organizations are customers of the Central Instrumentation Facility.",
-      "reason": "The facility is extended to external academic institutions on a chargeable basis."
+      "claim": "BIT Mesra participates in national accreditation and ranking schemes such as NAAC, NBA, and NIRF.",
+      "reason": "Menu items show Accreditation/Ranking Status (NAAC), (NBA), (NIRF) and mentions NIRF."
     },
     {
-      "claim": "Entrepreneurs and startups are target users of the BIT‑STEP and IIE/Startup policies.",
-      "reason": "Mission statements emphasize nurturing technology‑based startups and providing incubation support."
-    },
-    {
-      "claim": "Alumni and donors are indirect customer segments for fundraising and campus development.",
-      "reason": "Typical university structures rely on alumni support, though not explicitly mentioned."
+      "claim": "BIT Mesra hosts multiple campus sites including Mesra, Jaipur, Patna, Deoghar, Lalpur, and Noida.",
+      "reason": "Navigation lists multiple campuses."
     }
   ],
   "products_services": [
-    "Undergraduate, postgraduate, PhD and online academic programs",
-    "Research and development services",
-    "Innovation incubation and startup support (BIT‑STEP, IIE, Startup Policy)",
-    "Central Instrumentation Facility analytical services",
-    "Industry collaboration and MoU partnership programs",
-    "Value education and human values integration"
+    "Innovation Incubation and Entrepreneurship (IIE) Policy",
+    "Startup Policy",
+    "Entrepreneurship Development Cell (EDC)",
+    "Central Instrumentation Facility",
+    "Value Education Cell",
+    "BIT-STEP programme"
   ],
   "customer_segments": [
-    "Students (UG, PG, PhD, online)",
-    "Faculty and research staff",
-    "Industry partners and corporate collaborators",
-    "External academic/research institutions using instrumentation facilities",
-    "Entrepreneurs and startup founders"
+    "SC/ST students, faculty and staff",
+    "Entrepreneurs and startups",
+    "Academic and industry partners",
+    "Students and researchers using instrumentation facility",
+    "Employees seeking housing"
   ],
-  "positioning": "BIT Mesra positions itself as a premier national institute delivering comprehensive technical education, cutting‑edge research, and a robust innovation ecosystem that nurtures startups and collaborates closely with industry and government to drive inclusive socio‑economic development."
+  "positioning": "BIT Mesra positions itself as a comprehensive technical institute that not only delivers quality engineering education but also actively promotes social inclusion, innovation, entrepreneurship, and research support through dedicated facilities, policies, and industry collaborations."
 }

@@ -5,7 +5,7 @@ from sqlmodel import Session, select
 from crawler import Page, engine
 from config import COMPANY, URL, DATA
 from urllib.parse import urlparse          # add at the top
-from config import COMPANY, URL, DATA  
+  
 
 load_dotenv()
 
@@ -26,9 +26,11 @@ def load_pages(limit=10, chars=1200):
     return dict(list(latest.items())[:limit]), chars
 def build_profile():
     pages, chars = load_pages()
+    if not pages:
+        raise SystemExit("No crawled pages for this site, so no profile was created.")
     content = "\n\n".join(f"URL: {u}\n{t[:chars]}" for u, t in pages.items())
     reply = Groq().chat.completions.create(
-        model="openai/gpt-oss-120b",
+        model="openai/gpt-oss-20b",
         messages=[{"role": "system", "content": PROMPT},
                   {"role": "user", "content": content}],
         response_format={"type": "json_object"},

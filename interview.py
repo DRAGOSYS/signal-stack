@@ -16,7 +16,7 @@ Return JSON: {"question": str, "why": str}"""
 
 def next_question(profile, history):
     reply = Groq().chat.completions.create(
-        model="openai/gpt-oss-120b",
+        model="openai/gpt-oss-20b",
         messages=[
             {"role": "system", "content": PROMPT},
             {"role": "user", "content": json.dumps(

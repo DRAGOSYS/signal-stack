@@ -8,6 +8,7 @@ from analyze import Signal
 from monitor import CheckLog
 from run_weekly import RunLog, run
 from config import COMPANY
+from extras import company_page, interview_page, action_tracker, settings_page
 
 SQLModel.metadata.create_all(engine)
 st.set_page_config(page_title="Signal Stack", layout="wide")
@@ -15,7 +16,7 @@ st.set_page_config(page_title="Signal Stack", layout="wide")
 companies = sorted(p.name for p in Path("data").iterdir() if p.is_dir())
 company = st.sidebar.selectbox("Company", companies, index=companies.index(COMPANY))
 page = st.sidebar.radio("Page", ["Monday Brief", "Intelligence Feed",
-                                 "Sources", "Run Logs"])
+                                 "Sources", "Run Logs","Company","Interview","Settings"])
 st.title(f"{page}: {company}")
 
 with Session(engine) as session:
@@ -31,6 +32,7 @@ with Session(engine) as session:
             text = chosen.read_text(encoding="utf-8")
             st.download_button("Download", text, file_name=chosen.name)
             st.markdown(text)
+            action_tracker(company, text)
         else:
             st.info("No brief yet.")
 
@@ -90,6 +92,12 @@ with Session(engine) as session:
             from internal import analyse
             count = analyse(company, file.name, file.getvalue())
             st.success(f"Added {count} signals")
+    elif page == "Company":
+        company_page(company)
+    elif page == "Interview":
+        interview_page(company)
+    elif page == "Settings":
+        settings_page(company)
 
     else:
         for log in session.exec(select(RunLog).where(RunLog.company == company)

@@ -12,10 +12,10 @@ def get_links(base, limit=15):
         return []
     html = fetch_url(base)
     if not html:
-        return []
+        return [base]
     links = extract_links(html, url=base, external_bool=False)
     useful = [l for l in links if not any(word in l.lower() for word in SKIP)]
-    return sorted(useful)[:limit]
+    return [base] + sorted(useful)[:limit - 1]
 
 if __name__ == "__main__":
     links = get_links(BASE)
